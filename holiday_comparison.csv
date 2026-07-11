@@ -1,0 +1,7 @@
+country,day_category,total_days,avg_orders_per_day,avg_units_per_day,avg_revenue_per_day
+germany,Holiday,8,2.88,825.25,3765.71
+germany,Weekday,176,2.20,585.22,2727.86
+germany,Weekend,16,2.00,527.00,2092.11
+"united kingdom",Weekday,253,56.98,14967.48,76263.39
+"united kingdom",Holiday,5,48.20,12534.80,67274.55
+"united kingdom",Weekend,47,40.91,8189.28,39943.51
